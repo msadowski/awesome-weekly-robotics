@@ -72,6 +72,7 @@ A collection of useful links discovered through the work on [Weekly Robotics](ht
  * [USTC FLICAR Dataset](https://ustc-flicar.github.io/) - a heavy-duty VTOL dataset captured by a robotic bucket truck.
  * [Open X-Embodiment Dataset](https://robotics-transformer-x.github.io/) - A large open-source real robot dataset. It contains 1M+ real robot trajectories spanning 22 robot embodiments, from single robot arms to bi-manual robots and quadrupeds.
  * [L2D Dataset](https://huggingface.co/datasets/yaak-ai/L2D) - A huge dataset captured by driving schools in Germany. Article desribing this work in more detail can be found [here](https://huggingface.co/blog/lerobot-goes-to-driving-school).
+ * [Robot Frontline Price Tracker](https://robotfrontline.com/price-tracker/) - Public prices of 50+ robots on sale (humanoids, robot dogs, robot arms, home robots), each with the kind of price, the date it was checked, the source link and a dated price history. Free CSV download. Licence: CC BY 4.0.
 
 ## Drones
 
