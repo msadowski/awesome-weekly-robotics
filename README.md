@@ -214,6 +214,7 @@ A collection of useful links discovered through the work on [Weekly Robotics](ht
  * [Control Challenges](http://janismac.github.io/ControlChallenges/) - a set of control challanges that you can solve in the browser using Javascript.
  * [Robotics Conferences and School List](https://torydebra.github.io/AwesomeRoboticsConferencesAndSchoolsList/) - lists of robotics-related conferences and summer/winter schools.
  * [Arduino Library](https://thearduinolibrary.com/) - A library of thousands of Arduino libraries that contains a powerful search capabilities.
+ * [RoboFinders](https://robofinders.com) - A free directory of 172 robots and robotics repos, with the source linked next to each spec and no number shown where no source exists.
 
 ## Documentaries
  * [Pulling Power from the Sky: The Story of Makani](https://youtu.be/qd_hEja6bzE) - A documentary on Makani, a company that was producing energy from wind using kites.
