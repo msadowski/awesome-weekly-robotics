@@ -197,6 +197,7 @@ A collection of useful links discovered through the work on [Weekly Robotics](ht
  * [Calibration Desk Reference](https://www.tangramvision.com/resources/calibration-desk-reference) - an 80 page long document on sensor calibration from Tangram Vision with a direct download link on the website.
  * [Elements of Robotics](https://link.springer.com/book/10.1007/978-3-319-62533-1) - Open access book on robotics, directed towards beginners. The book has many algorithmic activities and exercises.
  * [Foundations of Robotics](https://foundations-of-robotics.org/) - an Open-access book on robotics, rather for beginners.
+ * [Arm Planning Is Not Magic](https://autonomics-labs.github.io/arm-planning-is-not-magic/) - Free course on robot arm motion planning from first principles: configuration space, collision checking, sampling-based planners, path smoothing and time-optimal timing, built from scratch in Python and compared with OMPL. Runs in the browser, with self-checking exercises. Licence: MIT.
 
 ## Tutorials
  * [Flying planes with JavaScript](https://pomax.github.io/are-we-flying/) - a tutorials on integrating with Microsoft Flight Simulator 2020 API that ends with developing some autopilot-like functionality.
