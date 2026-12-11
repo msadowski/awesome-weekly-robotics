@@ -34,6 +34,7 @@ A collection of useful links discovered through the work on [Weekly Robotics](ht
  * [Sesame Robot](https://github.com/dorianborian/sesame-robot/) - ESP32-based low-cost quadruped robot. Locence: Apache 2.0.
 
 ### Bipedals
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
  * [Open Duck Mini v2](https://github.com/apirrone/Open_Duck_Mini) - A miniaturized version of Disney's BDX droid. Licence: Apache 2.0.
  * [Poppy Humanoid](https://github.com/poppy-project/poppy-humanoid) - An open-source and 3D printed humanoid robot. Licence: Hardware CC BY-SA, Software: GPL v3.
 
