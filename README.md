@@ -59,6 +59,7 @@ A collection of useful links discovered through the work on [Weekly Robotics](ht
  * [LinuxCNC](http://linuxcnc.org/) - Open Source software that can drive milling machines, lathes, 3d printers, laser cutters, plasma cutters, robot arms, hexapods, and more. Licence: GPLv2.
  * [Freeloader](https://www.creativemachineslab.com/freeloader.html) - A low cost, desktop size, open source, universal testing machine, designed for inexpensive high-throughput material testing. Licence: BSD (according to the [paper](https://www.creativemachineslab.com/uploads/6/9/3/4/69340277/detc2011_amend.pdf)).
  * [DIY-CNC-machine](https://github.com/maxvfischer/DIY-CNC-machine) - A very thorough DIY build of a CNC machine based on a Makita router with a very permissive licence.
+ * Intrinsic [Open Machine Tending Solution](https://github.com/intrinsic-ai/intrinsic-omts) - A full stack solution for loading and unloading CNC machines. 
 
 ## Datasets
  * [KITTI Vision Benchmark Suite](http://www.cvlibs.net/datasets/kitti/) - Vision benchmark captured in Karlsruhe, contains data fro LiDAR, GPS and stereo cameras. Licence: CC BY-NC-SA 3.0.
