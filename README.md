@@ -59,6 +59,7 @@ A collection of useful links discovered through the work on [Weekly Robotics](ht
  * [LinuxCNC](http://linuxcnc.org/) - Open Source software that can drive milling machines, lathes, 3d printers, laser cutters, plasma cutters, robot arms, hexapods, and more. Licence: GPLv2.
  * [Freeloader](https://www.creativemachineslab.com/freeloader.html) - A low cost, desktop size, open source, universal testing machine, designed for inexpensive high-throughput material testing. Licence: BSD (according to the [paper](https://www.creativemachineslab.com/uploads/6/9/3/4/69340277/detc2011_amend.pdf)).
  * [DIY-CNC-machine](https://github.com/maxvfischer/DIY-CNC-machine) - A very thorough DIY build of a CNC machine based on a Makita router with a very permissive licence.
+ * Intrinsic [Open Machine Tending Solution](https://github.com/intrinsic-ai/intrinsic-omts) - A full stack solution for loading and unloading CNC machines. 
 
 ## Datasets
  * [KITTI Vision Benchmark Suite](http://www.cvlibs.net/datasets/kitti/) - Vision benchmark captured in Karlsruhe, contains data fro LiDAR, GPS and stereo cameras. Licence: CC BY-NC-SA 3.0.
@@ -106,6 +107,7 @@ A collection of useful links discovered through the work on [Weekly Robotics](ht
  * [Segment Anything](https://github.com/facebookresearch/segment-anything) - The Segment Anything Model (SAM) produces high quality object masks from input prompts such as points or boxes, and it can be used to generate masks for all objects in an image. Licence: Apache 2.0.
  * [LeRobot](https://github.com/huggingface/lerobot) - Developped by Hugging Face, LeRobot provides models, datasets and tools for real-world robotics in PyTorch. Licence: Apache 2.0.
  * [LiveKit](https://github.com/livekit/livekit) - LiveKit is an open-source WebRTC SFU & SDKs to enable low-latency realtime streaming of video, audio, & data.  SDKs available in [Rust](https://github.com/livekit/rust-sdks), [Python](https://github.com/livekit/python-sdks), [C++](https://github.com/livekit/client-sdk-cpp), [Javascript](https://github.com/livekit/client-sdk-js), [Swift](https://github.com/livekit/client-sdk-swift), [Kotlin](https://github.com/livekit/client-sdk-android), [Unity](https://github.com/livekit/client-sdk-unity), [Flutter](https://github.com/livekit/client-sdk-flutter), [ESP32](https://github.com/livekit/client-sdk-esp32).  License: Apache 2.0.
+ * [Intrinsic Open Core](https://github.com/intrinsic-ai/intrinsic-core) - Intrinsic Core is an open-source, hardware-agnostic real-time control framework, SDK, and local runtime designed for industrial robotics. It provides foundational building blocks such as AI perception, simulation, and real-time motion planning to make building advanced robotics applications faster and easier. The framework easily integrates with existing ROS 2 packages. Licence: Apache 2.0
 
 ### SLAM
  * [Cartographer](https://github.com/googlecartographer/cartographer) - 2D and 3D SLAM library, supports multiple platforms and sensor configurations. Licence: Apache 2.0.
