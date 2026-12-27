@@ -32,6 +32,7 @@ A collection of useful links discovered through the work on [Weekly Robotics](ht
  * [Stanford Quadruped (Pupper)](https://github.com/stanfordroboticsclub/StanfordQuadruped) - A low cost quadruped robot with the BoM coming to around $600-900 depending on what components you already have. Licence: MIT.
  * [Open Dynamic Robot Initiative](https://open-dynamic-robot-initiative.github.io/) - An Open Torque-Controlled Modular Robot Architecture for Legged Locomotion Research. Licence: BSD-3.
  * [Sesame Robot](https://github.com/dorianborian/sesame-robot/) - ESP32-based low-cost quadruped robot. Locence: Apache 2.0.
+ * [itwalks dog](https://github.com/abdumutalipabay0/itwalks) - A 3D-printable quadruped for twelve hobby servos and an ESP32, with parts for around $440-640, a build guide and a gait found in MuJoCo. One Python file draws it, so leg length and servos can be changed. Licence: MIT.
 
 ### Bipedals
  * [Open Duck Mini v2](https://github.com/apirrone/Open_Duck_Mini) - A miniaturized version of Disney's BDX droid. Licence: Apache 2.0.
