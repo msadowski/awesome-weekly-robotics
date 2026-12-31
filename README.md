@@ -123,6 +123,7 @@ A collection of useful links discovered through the work on [Weekly Robotics](ht
  * [LIO-SAM](https://github.com/TixiaoShan/LIO-SAM) - A real-time lidar-inertial odometry package with very promising results for multi-beam LiDARS. Licence: BSD-3 Clause.
 
 ## Simulators
+ * [BotsTest AI Lab](https://ai.botstest.com/) - Zero-install browser robotics simulation workbench powered by MuJoCo 4.2.0 WASM and Rapier3D featuring 74 official MuJoCo Menagerie robots, 3-tier physics-verified tasks (Easy/Medium/Hard), and real-time classical control labs. Licence: Free online web workbench.
  * [v-rep](http://www.coppeliarobotics.com/) - A robot simulator with integrated development environment. Based on a distributed control architecture: each object/model can be individually controlled via an embedded script, a plugin, a ROS or BlueZero node, a remote API client, or a custom solution. It comes in free educational or paid commercial versions.
  * [ARGoS](https://www.argos-sim.info/) - ARGoS is a multi-physics robot simulator. It can simulate large-scale swarms of robots of any kind efficiently. Licence: MIT.
  * [Gazebo](http://gazebosim.org/) - Open Source simulator that plays nicely with ROS developed by OSRF. Supports 4 physics engines. Licence: Apache 2.0.
